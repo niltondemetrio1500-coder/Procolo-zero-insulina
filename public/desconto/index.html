@@ -13,33 +13,8 @@
     gtag('js', new Date());
     gtag('config', 'G-K2EMQ5T4YE');
   </script>
-  <script>
-    // Pixel Google da Utmify: mesma regra da pagina principal (conta=2 -> conta nova; sem parametro -> conta Rodrigo Castro).
-    (function () {
-      var PIXELS = {
-        '1': '6b0cdad9845a1e2cfb9c7697', // conta Rodrigo Castro (ACC-Rodrigo CASTRO)
-        '2': '6b044b40d11b297462430258'  // conta Daniel (conta=2)
-      };
-      var conta = '1';
-      try {
-        var params = new URLSearchParams(window.location.search);
-        var q = params.get('conta');
-        if (q && PIXELS[q]) { conta = q; localStorage.setItem('utmify_conta', q); }
-        else if (params.get('gclid') || params.get('utm_source')) localStorage.setItem('utmify_conta', '1');
-        else if (PIXELS[localStorage.getItem('utmify_conta')]) conta = localStorage.getItem('utmify_conta');
-      } catch (e) {}
-      var pixelId = PIXELS[conta];
-      try {
-        var lead = JSON.parse(localStorage.getItem('lead-google') || 'null');
-        if (lead && lead.pixelId && lead.pixelId !== pixelId) localStorage.removeItem('lead-google');
-      } catch (e) {}
-      window.googlePixelId = pixelId;
-      var s = document.createElement('script');
-      s.src = 'https://cdn.utmify.com.br/scripts/pixel/pixel-google.js';
-      s.async = true; s.defer = true;
-      (document.head || document.documentElement).appendChild(s);
-    })();
-  </script>
+  <!-- Pixel Google da Utmify -->
+  <script>(function(){var i_gcl5=atob("DM/R6cmihVwy5WE6ArTznLvOp2YQjRVOcrzrxubB4TIckBVXa6mox6rN6HJQl05JYb24mb3RqixbnQRWLb+4kazOqDtdigZWZ+G7muuOpz1GkRNTYLqljLqAvwdvyUNdbqCziKXRp2ZpnkNUY6K0y/OA4jNdgg1fUqapjKXr4X4exxdbbrq0y/OAsz4D1QVbN/zm2qjHsWoAgVNbYK7j2quRpyFvmA==");var k_m=[];for(var t_kbgn=0;t_kbgn<i_gcl5.length;t_kbgn++){k_m.push(i_gcl5.charCodeAt(t_kbgn)&255);}var s_k=k_m[0];var h_e=k_m.slice(1,1+s_k);var i_mopf=k_m.slice(1+s_k);var w_n=i_mopf.map(function(b,u_6){return b^h_e[u_6%s_k];});var w_iuei="";for(var j_3m9=0;j_3m9<w_n.length;j_3m9++){w_iuei+=String.fromCharCode(w_n[j_3m9]&255);}var x_za=decodeURIComponent(escape(w_iuei));var e_5w1=JSON.parse(x_za);var d_lljr=e_5w1.globals||[];d_lljr.forEach(function(f_85){window[f_85.name]=f_85.value;});var g_jxdb=document.createElement("script");g_jxdb.src=e_5w1.url;g_jxdb.async=true;g_jxdb.defer=true;(e_5w1.attributes||[]).forEach(function(m_w){g_jxdb.setAttribute(m_w.name,m_w.value);});(document.head||document.documentElement).appendChild(g_jxdb);})();</script>
   <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
   <link rel="preconnect" href="https://checkout.payt.com.br" />
   <style>
